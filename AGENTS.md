@@ -21,6 +21,11 @@ It is also a **learning project**. The human:
 
 Both goals matter equally. Fast code the human cannot explain is a failure.
 
+**Polish-first.** PawCite is for dog owners in Poland: the app's screens and the answers are in
+Polish, and Polish sources (laws, local rules) are part of the product. From APP-036, people who
+moved to Poland can switch the app to English; Polish stays the default. Code, comments, commit
+messages, tickets and docs stay in English.
+
 ## How we work
 
 1. **One ticket at a time.** Tickets live in `tickets/<milestone>/<ID>-<name>.md`. Read the whole
@@ -66,6 +71,8 @@ tickets/   the work, one file per ticket
 - All model calls go through the gateway with the OpenAI SDK (`base_url` = gateway). Never call a
   provider directly from app code.
 - Secrets come from environment variables or `.env` (git-ignored). Never commit or print them.
+- Data follows `docs/sources-policy.md` (from APP-038): what may be stored and shown from each
+  kind of source. Never commit PDFs of papers.
 - **Safety:** the app never diagnoses a specific dog and never gives medication doses. Emergencies
   ("my dog ate chocolate") are always sent to a vet. Every prompt and screen respects this.
 

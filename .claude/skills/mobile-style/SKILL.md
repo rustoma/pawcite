@@ -70,6 +70,16 @@ characters in both — the app for instant feedback, the API because it is the r
 
 Show a real message on failure ("Could not reach the API"), never a swallowed error.
 
+## Language and motion
+
+- Screens are in **Polish** by default, with **English** for people who moved to Poland (APP-036).
+  Every string lives in `src/i18n/pl.ts` and `src/i18n/en.ts`, with the same keys; components
+  never hard-code text. Code and comments stay in English.
+- Answers are **blocks** (APP-027): one presentational component per block type in
+  `src/components/blocks/`, chosen by an exhaustive `switch` on `type`.
+- Every animation respects reduce motion (`useReducedMotion()`), and meaning never depends on
+  motion or colour alone: a verdict always says its level in words.
+
 ## Safety on screen
 
 The same product rule as the API, visible to the user:

@@ -31,6 +31,8 @@ LABEL_COLORS = {
     "ci": "4F46E5",
     "database": "336791",
     "docker": "2496ED",
+    "animation": "DB2777",
+    "data": "0891B2",
 }
 DEFAULT_COLOR = "94A3B8"
 

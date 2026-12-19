@@ -6,11 +6,13 @@ Small, numbered steps. Each one teaches something and leaves the project working
 
 ```
 tickets/
-├── M0-setup/              APP-001 … APP-004
-├── M1-python-basics/      APP-005 … APP-007
-├── M2-python-project/     APP-008 … APP-012
-├── M3-first-api/          APP-013 … APP-018
-└── M4-first-mobile-app/   APP-019 … APP-026
+├── M0-setup/                       APP-001 … APP-004
+├── M1-python-basics/               APP-005 … APP-007
+├── M2-python-project/              APP-008 … APP-012
+├── M3-first-api/                   APP-013 … APP-018
+├── M4-first-mobile-app/            APP-019 … APP-026
+├── M5-answers-you-can-see/         APP-027 … APP-037
+└── M6-sources-and-evidence-cards/  APP-038 … APP-042
 ```
 
 The order across both repos (`llm-gateway` and `pawcite`) is in `../LEARNING-PATH.md`.
@@ -36,7 +38,7 @@ Every ticket has a header (read by `scripts/create_issues.py`) and the same sect
 
 - **S**: about an hour or less. **M**: one to two hours.
 - `hands-on`: **you** write the code; the AI explains, hints and reviews.
-- Other labels describe the area: `python`, `api`, `llm`, `mobile`, `database`, `testing`, `ci`, `docker`, `setup`, `ai`, `learning`.
+- Other labels describe the area: `python`, `api`, `llm`, `mobile`, `database`, `testing`, `ci`, `docker`, `setup`, `ai`, `learning`, `animation`, `data`.
 
 ## How to work on a ticket
 

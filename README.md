@@ -3,6 +3,9 @@
 A dog-research assistant: ask a question about dogs and get an answer grounded in published
 studies, with citations and an honest label for how strong the evidence is.
 
+Built for dog owners in Poland: answers in Polish (or English, for people who moved here), from
+international research and Polish law, shown as interactive cards rather than walls of text.
+
 > **Status:** early. Built ticket by ticket as a learning project. See [ROADMAP.md](ROADMAP.md).
 > PawCite shares research; it is not veterinary advice.
 
