@@ -44,6 +44,7 @@ detailed files are written when you reach them.
 - [ ] APP-028 The model answers in blocks
 - [ ] APP-029 Can my dog eat it? A food list from veterinary sources
 - [ ] APP-030 /ask checks the food list first
+- [ ] APP-043 Stay on topic: a question sorter *(added later, done after APP-030)*
 - [ ] APP-031 Draw the blocks in the app *(hands-on)*
 - [ ] APP-032 Animate the verdict card
 - [ ] APP-033 Blocks appear one by one

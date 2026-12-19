@@ -4,7 +4,7 @@ title: Draw the blocks in the app
 milestone: APP-M5 · Answers you can see
 labels: mobile, hands-on
 size: M (about 2 h)
-depends_on: APP-030
+depends_on: APP-043
 ---
 
 # APP-031 · Draw the blocks in the app
@@ -38,6 +38,8 @@ This is the end of the wall of text: each kind of answer gets a shape you can ta
    - `MythFactCard`: "Mit" and "Fakt"
    - `VetAlert`: red, with a "Znajdź całodobowego weterynarza" button that opens a maps search
      for "całodobowy weterynarz"
+   - `OffTopicCard` (from APP-043): the mascot, the message, and the three example questions as
+     buttons that ask them
 4. Put the level colours, for light and dark mode, in `src/theme.ts`.
 5. Take screenshots of every block on a real phone, in light and dark mode.
 
